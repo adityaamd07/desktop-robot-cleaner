@@ -301,7 +301,10 @@ Once the webserver is running, does the actual physical sweep timing (interval =
 When I do add a tactile-button endstop later, does it change anything about the current current_position/RESETTING logic, or does it just add a new state/trigger on top?
 
 
+## Housekeeping and Shifting Firmware Architecture -- 9/4
+I have recently discovered that my WiFi based approach for this project will not work as I intended. My apartment and university wifi appear to have security measures to block devices speaking to each other via WiFi, which makes the project a massive pain. Therefore, I have decided to switch to a Bluetooth driven robot rather than a Wifi driven robot, utilizing BLE (Bluetooth Low Energy) commands. The obvious reason that I have switched to BLE is because the WiFi system is not feasible, but, from my research, there are perceived benefits. The commands I will be sending to my robot are tiny in size, and I do think that it makes more sense to use BLE to send these commands rather than WiFi, which is hugely overkill for the task that I have set out to complete. I have downloaded a BLE scanner app on my phone, and I spent much of today learning about the BLE architecture. 
 
+**Decision:** 
 
 
 

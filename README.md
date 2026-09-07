@@ -17,6 +17,7 @@ I am currently doing the following:
 
 Future Goals/Ideas: 
 - Redesign chassis to be a 7"x 7" square, which will result in better use of space as many components are rectangular in nature
+- Switch to RTOS framework for closed loop design
 - Add autonomous capabilities
     - IMU + Encoders? 
     - Something else??
