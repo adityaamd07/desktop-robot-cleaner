@@ -1,28 +1,22 @@
 # desktop-robot-cleaner
-The goal of this project is for myself, a rising sophomore mechanical engineering student, to create a desktop cleaning with autonomous capabilities. The individual goals and markers of this project have changed quite a bit since its inception in May, but I have learned quite a bit by doing this and it has been a lot of fun!
+A desktop robot meant to sweep debris off a smooth surface and then
+sanitize it. I started it as a rising sophomore in mechanical engineering
+with no design or electronics experience.
 
-**Project Status:** In progress
+## The plan
+| Phase | Goal | Outcome |
+|---|---|---|
+| 1 | Human-controlled driving, sweeping and spray | Not completed |
+| 2 | Automatic cleaning pad changing | Not started |
+| 3 | Autonomous driving | Not started |
 
 ## Project accomplishments, current happenings, and future goals 
 Since the project's start I have done the following: 
 - Designed and fabricated a 7" circular chassis, ensuring that the chassis is able to fit tight space constraints between all components
-- Designed a Scotch Yoke mechanism to move a cleaning pad back and forth, effectively sweeping areas. 
+- Designed a Scotch Yoke mechanism to move a cleaning pad back and forth, designed to sweep areas. 
 - Selected the proper materials, including chassis make, sensors, motors, and main chip driving performance
 - Breadboard tested and permanently soldered components, utilizing IC sockets, screw terminals, and multmeter testing to ensure connectivity. 
 - Designed a C++ firmware architecture using PlatformIO to have manual drive and sweeping capabilities
-
-I am currently doing the following: 
-- Attempting to synthesize C++ firmware, physical mechanisms, and electrical components together in one working system 
-  by using the ESP32's bluetooth capabilities to handle manual driving and sweeping
-
-Future Goals/Ideas: 
-- Redesign chassis to be a 7"x 7" square, which will result in better use of space as many components are rectangular in nature
-- Switch to RTOS framework for closed loop design
-- Add autonomous capabilities
-    - IMU + Encoders? 
-    - Something else??
-- Introduce a spray mechanism so the robot can sanitize a surface and sweep it in one pass. 
-
 
 ## Repo Structure: 
 - docs
@@ -42,6 +36,29 @@ Future Goals/Ideas:
     - test: any test code
     - pio/build: ESP32 files preloaded by platformio
     - vscode: json files preloaded by vscode
+
+## Status: Paused before v1 (December 2026)
+I'm pausing this project before getting a fully working robot. The firmware was
+completed and not uploaded to the ESP32, and the mechanical design has problems that
+I think are worth taking a long time to think about before resuming development.
+
+## What went wrong
+- I didn't have a full CAD model ready before going into assembly. 
+- The cleaning mechanism sits too low, so the robot isn't really drivable.
+  It needed a caster and better height measurements.
+- The 7" circular chassis was too small for my mostly square components,
+  and the single level got crowded.
+- The cleaning mechanism was a 3D printing nightmare. 
+
+## What I'd do differently
+- Model everything in CAD first, including screws, nuts and electronics.
+- Use a larger, two-tier chassis.
+- Simplify printed parts and use heat-set inserts.
+- Compare a rack and pinion against the crank-slider before committing.
+
+## What I got out of it
+General principles of how to plan an engineering project, and a clearer idea of how to plan
+a mechanical build before making parts.
 
 
 
